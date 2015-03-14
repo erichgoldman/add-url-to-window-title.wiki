@@ -62,7 +62,7 @@ To change the setting to enable compatibility with this add-on setting (tested o
 
 #### Screenshot of the setting in KeePass
 
-![Screenshot showing where the settings can be found and how to change](# "Screenshot of KeePass Auto-Type Settings")
+![Screenshot showing where the settings can be found and how to change](https://raw.githubusercontent.com/wiki/erichgoldman/add-url-to-window-title/images/keepass-settings-Cancel-auto-type-when-the-target-window-title-changes.png)
 
 #### Screencast for how to configure in KeePass
 
