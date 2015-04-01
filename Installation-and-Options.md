@@ -3,10 +3,8 @@
 ##Installation
 
 
-**Please note: The add-on has not yet been uploaded to the Mozilla Add-On Directory. Please follow the "Package Yourself" instructions at this point.**
-
 ### Through Mozilla Add-on Directory
-For most users, the easiest and most direct way is to install the signed add-on through the [Mozilla Add-On Directory](http://# "The page hosting the click to install method for this add-on"). If you are using the Firefox browser, then you can install with one click by finding the add-on in the directory and clicking the green "Add to Firefox button". This add-on uses the restartless add-on SDK so you will not have restart your browser after installing. However, you will have to refresh any open tabs in which you would like to use the add-on. It will work in all new tabs opened after installation without requiring a refresh.
+For most users, the easiest and most direct way is to install the signed add-on through the [Mozilla Add-On Directory](http://https://addons.mozilla.org/en-US/firefox/addon/add-url-to-window-title/ "The page hosting the click to install method for this add-on"). If you are using the Firefox browser, then you can install with one click by finding the add-on in the directory and clicking the green "Add to Firefox button". This add-on uses the restartless add-on SDK so you will not have restart your browser after installing. However, you will have to refresh any open tabs in which you would like to use the add-on. It will work in all new tabs opened after installation without requiring a refresh.
 
 You can watch the [installation and setup video](http://# "Watch the video at YouTube" to learn more).
 </div>
