@@ -116,6 +116,10 @@ After you have saved, now you can test your Auto-Type rule: Return to your brows
 
 If everything worked as planned, you should now test that the auto-type rule will not be activated at the wrong time. Logout from the web page and return to the sign-in page. Select the password field this time **instead of** the username field. The window title should be updated to reflect the `name` and `id` from the password field now. Type your global auto-type shortcut key - **nothing should happen**. Because the window title does not contain the `id` or `name` attributes expected from the username field the auto-type rule will not match. This prevents you from accidentally starting auto-type at the wrong time. You should confirm that the auto-type rule will not activate when no field has focus or when another input field, such as a search field, is selected. You can now avoid the inconvenience and security risk of accidentally typing your password in the wrong place, and therefore prevent accidentally exposing or leaking your password.
 
+#### Screencast / Walkthrough (Demo 1)
+
+You can watch a video to see a walkthrough of how to setup KeePass and FireFox to create auto-type rules as described above by viewing [Demo 1](https://github.com/erichgoldman/add-url-to-window-title/wiki/Video---Demo-1).
+
 
 ### Setup Walkthrough - Real World Example for https://login.yahoo.com/
 
