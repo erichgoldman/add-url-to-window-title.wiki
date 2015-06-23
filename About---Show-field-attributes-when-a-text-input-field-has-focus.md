@@ -66,7 +66,7 @@ To change the setting to enable compatibility with this add-on setting (tested o
 
 #### Screencast for how to configure in KeePass
 
-The screencast is available on [YouTube](https://www.youtube.com/user/EricHGoldman "Screencast of the steps needed to make the change within KeePass")
+The screencast is available on [YouTube](https://youtu.be/mTTs4jWoYNk "Screencast of the steps needed to make the change within KeePass")
 
 
 
