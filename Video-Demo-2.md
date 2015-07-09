@@ -1,8 +1,8 @@
 # Demo 2
 
-This is the second demo video for Add URL To Window Title Add-On (Video 2 of 4). In this video you can see how to setup a set of rules on page where the main log in page has a feature that remembers the username using a cookie. As a result, when the username is already pre-filled you need a separate rule to handle just typing the password and submitting. This video will help you learn how to create and use multiple rules to address this case or similar cases where the log in page changes based on some criteria. The video also shows how to configure KeePass so the default rule is not triggered due to URL matching (@04:14). You can watch the video at [YouTube](pending "View the Demo Video at YouTube").
+This is the second demo video for Add URL To Window Title Add-On (Video 2 of 4). In this video you can see how to setup a set of rules on page where the main log in page has a feature that remembers the username using a cookie. As a result, when the username is already pre-filled you need a separate rule to handle just typing the password and submitting. This video will help you learn how to create and use multiple rules to address this case or similar cases where the log in page changes based on some criteria. The video also shows how to configure KeePass so the default rule is not triggered due to URL matching (@04:14). You can watch the video at [YouTube](http://youtu.be/KZ8SenL3Ax4 "View the Demo Video at YouTube").
 
-[![Thumbnail from Video on YouTube](pending/0.jpg)](pending)
+[![Thumbnail from Video on YouTube](http://img.youtube.com/vi/KZ8SenL3Ax4/0.jpg)](http://youtu.be/KZ8SenL3Ax4)
 
 
 I have taken the time to fully caption this video. If English is not your native language you can translate from the caption file below in [Subrip](https://en.wikipedia.org/wiki/SubRip#SubRip_text_file_format) format. If you make a full translation or find an error, please feel free to submit an issue. With your permission, I will attach the subtitle translation on the YouTube video.
