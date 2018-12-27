@@ -1,4 +1,4 @@
-#Recommended Auto-Type Settings for KeePass
+# Recommended Auto-Type Settings for KeePass
 
 This add-on is designed to be used primarily with KeePass. Therefore, to get optimal usage out of the combined setup between these two programs, we recommend the following settings:
 
